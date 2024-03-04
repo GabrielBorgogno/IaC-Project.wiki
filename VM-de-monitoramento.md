@@ -1,5 +1,4 @@
-# Projeto IaC para Infraestrutura de Monitoramento
-Este projeto de Infraestrutura como Código (IaC) foi desenvolvido para provisionar e configurar uma infraestrutura de monitoramento usando o Vagrant. A infraestrutura inclui o Prometheus, Grafana, Node Exporter, Alertmanager e Nginx para balanceamento de carga.
+
 
 ![image](https://github.com/GabrielBorgogno/IaC_project/assets/92234529/05bd1ec4-b651-4511-ae49-325f2fb08ea1)
 
